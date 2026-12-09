@@ -8,24 +8,11 @@
 		<version>3.4.5</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.coditas</groupId>
+	<groupId>com.anshthapliyal</groupId>
 	<artifactId>ToolManagementSystem</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>Tool Management System</name>
 	<description>Collaborative Tool Management System Project</description>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
-	<developers>
-		<developer/>
-	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
 	<properties>
 		<java.version>17</java.version>
 	</properties>
